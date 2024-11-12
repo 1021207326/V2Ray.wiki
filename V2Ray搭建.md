@@ -54,4 +54,5 @@ https://github.com/2dust/v2rayN/releases
 
 复制上面的url 导入即可
 
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/3aaafca3-ac73-4609-aa40-5aea016931e5)
+
