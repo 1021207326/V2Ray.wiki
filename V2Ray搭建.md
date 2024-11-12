@@ -4,29 +4,19 @@
 wget https://git.io/v2ray.sh
 bash v2ray.sh
 安装完成回有如下信息：
-******使用协议: VMess-TCP****
-**********
-******-------------- VMess-TCP-59817.json -------------****
-**********
-******协议 (protocol)     = vmess****
-**********
-******地址 (address)         = 43.207.160.218****
-**********
-******端口 (port)         = 59817****
-**********
-******用户ID (id)         = 81889624-5a80-4115-ac80-264f6ef97fdd****
-**********
-******传输协议 (network)     = tcp****
-**********
-******伪装类型 (type)     = none****
-**********
+`使用协议: VMess-TCP
+-------------- VMess-TCP-59817.json -------------
+协议 (protocol) 	= vmess
+地址 (address) 		= 43.207.160.218
+端口 (port) 		= 59817
+用户ID (id) 		= 81889624-5a80-4115-ac80-264f6ef97fdd
+传输协议 (network) 	= tcp
+伪装类型 (type) 	= none
 
-******警告! 首次安装请查看脚本帮助文档: https://233boy.com/v2ray/v2ray-script/****
-**********
+警告! 首次安装请查看脚本帮助文档: https://233boy.com/v2ray/v2ray-script/
 
-******------------- 链接 (URL) -------------****
-**********
-******vmess://eyJ2IjoyLCJwcyI6IjIzM2JveS10Y3AtNDMuMjA3LjE2MC4yMTgiLCJhZGQiOiI0My4yMDcuMTYwLjIxOCIsInBvcnQiOiI1OTgxNyIsImlkIjoiODE4ODk2MjQtNWE4MC00MTE1LWFjODAtMjY0ZjZlZjk3ZmRkIiwiYWlkIjoiMCIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwicGF0aCI6IiJ9******
+------------- 链接 (URL) -------------
+vmess://eyJ2IjoyLCJwcyI6IjIzM2JveS10Y3AtNDMuMjA3LjE2MC4yMTgiLCJhZGQiOiI0My4yMDcuMTYwLjIxOCIsInBvcnQiOiI1OTgxNyIsImlkIjoiODE4ODk2MjQtNWE4MC00MTE1LWFjODAtMjY0ZjZlZjk3ZmRkIiwiYWlkIjoiMCIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwicGF0aCI6IiJ9`
 
 
 
