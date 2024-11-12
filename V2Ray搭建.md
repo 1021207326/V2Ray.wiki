@@ -2,7 +2,9 @@
 
 # 安装v2ray
 
-wget https://git.io/v2ray.sh && bash v2ray.sh
+wget https://git.io/v2ray.sh
+
+bash v2ray.sh
 
 安装完成返回如下信息 链接 (URL)可以直接使用：
 ```
@@ -49,7 +51,7 @@ vmess://eyJ2IjoyLCJwcyI6IjIzM2JveS13cy12bWVzcy13cy10bHMubC1rLWUuc2hvcCIsImFkZCI6
 
 
 
-下载客户端windows
+# 下载客户端windows
 https://github.com/2dust/v2rayN/releases
 
 复制上面的url 导入即可
